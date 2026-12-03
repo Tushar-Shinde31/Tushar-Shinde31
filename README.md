@@ -122,16 +122,6 @@ I enjoy turning **raw data → trusted data → analytics-ready data → intelli
 
 ---
 
-# 🏆 Achievements
-
-| Achievement                 | Highlight                |
-| --------------------------- | ------------------------ |
-| 🥉 i-Nnovate Hackathon 2023 | **Top 3**                |
-| 💰 Hackathon Award          | **₹30,000**              |
-| 💻 LeetCode                 | **400+ Problems Solved** |
-| 📈 College Ranking          | **Top 5%**               |
-
----
 
 # 🔥 Contribution Streak
 
@@ -153,31 +143,6 @@ I enjoy turning **raw data → trusted data → analytics-ready data → intelli
 🔹 Connecting Data Engineering with Generative AI
 🔹 Preparing production-ready data architectures
 ```
-
----
-
-# 🌱 Currently Learning
-
-**Microsoft Fabric**
-`OneLake` • `Data Factory` • `Lakehouse` • `Warehouse`
-
-**Advanced Data Engineering**
-`Spark Optimization` • `Delta Lake` • `Incremental Processing` • `Data Quality`
-
-**Generative AI**
-`RAG` • `Vector Search` • `LLM Applications` • `AI + Data Engineering`
-
----
-
-# 💡 My Engineering Philosophy
-
-> **"Build the data foundation first. Then build intelligence on top of it."**
-
-I believe great AI systems start with **clean, reliable, well-modeled data**.
-
-That's why I'm particularly interested in the intersection of:
-
-**☁️ Cloud Data Engineering + ⚡ Big Data + 🤖 Generative AI**
 
 ---
 
