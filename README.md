@@ -133,19 +133,6 @@ I enjoy turning **raw data → trusted data → analytics-ready data → intelli
 
 ---
 
-# 📊 What I'm Currently Working On
-
-```text
-🔹 Building scalable Azure data pipelines
-🔹 Improving PySpark & Databricks expertise
-🔹 Exploring Microsoft Fabric & OneLake
-🔹 Building RAG-based applications
-🔹 Connecting Data Engineering with Generative AI
-🔹 Preparing production-ready data architectures
-```
-
----
-
 # 🤝 Let's Connect
 
 I'm interested in opportunities involving:
