@@ -17,9 +17,6 @@
   <a href="https://www.linkedin.com/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
-  <a href="https://portfolio-tush.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-  </a>
 </p>
 
 <img src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" alt="GitHub Contribution Animation" width="500"/>
@@ -149,9 +146,6 @@ I'm interested in opportunities involving:
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://portfolio-tush.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
 
 </div>
 
